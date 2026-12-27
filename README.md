@@ -40,6 +40,8 @@ Then all 96: the same line without `--first 2`.
 | Google Gemini | `https://generativelanguage.googleapis.com/v1beta/openai` | the page we read does not say if a reply limit works |
 | Anthropic | `https://api.anthropic.com/v1` | meant for tests and comparisons; `reasoning_effort` is ignored there; a key that also needs a workspace header does not work with this program |
 
+These are addresses for the program, not pages to open in a browser.
+
 We tried a local model only. The addresses are from the makers' own pages, read on 27 December 2026.
 
 **An API key** goes into the environment variable `NOGAP_API_KEY` before the run, in the same terminal. On a Mac or Linux: `export NOGAP_API_KEY="your key"`. In PowerShell: `$env:NOGAP_API_KEY = "your key"`. It is sent only to the address you type, and only over https (or to your own computer). It is never printed or stored, and never sent to us.
