@@ -1,0 +1,42 @@
+LIMITS (edition 1)
+
+WHAT THE SCORE DOES NOT SHOW
+- It shows how well a model knows the usual pace of different kinds of facts.
+  It does not show that a model knows today's facts, feels time, is safe, or
+  works well.
+- It is no ranking. Scores that lie close together do not order two models.
+- Scores are self-reported. People can look facts up, edit answers or send the
+  answers of another model. We cannot see that.
+- The key is hidden, but someone with many tries could find parts of it. A list
+  of typed guesses, one for each sort of note, can pass without any model. Such
+  a list is a strong model's knowledge written down, so a score cannot prove
+  which model answered.
+- The helpers of an agent app carry the app's own instructions and tools, and
+  perhaps memory notes. Such a score has the label "Agent app". It is not the
+  same as a score by API.
+- The range does not cover differences from run to run, or errors in our counts.
+- A model can refuse. If its safety filter stops an answer, keep the empty answer and do not ask again. With more than 5% missing there is no score.
+- The key is an estimate for a test, not a forecast about a person or a job.
+  We counted how often such facts changed from September 2023 to the start of
+  December 2026. Other years can be different.
+- Public lists are sometimes late. For a few kinds we counted again from other
+  public sources.
+- Claude helped to build this test, and Claude models are in our table.
+
+WHICH MODELS
+- The model's training must end by 21 December 2026. If the maker gives no
+  date, a release before 22 December 2026 is enough.
+- Later models may be marked wrong for knowing what happened. Their entries
+  are labelled "Not comparable".
+
+HOW LONG
+- This edition closes after 31 December 2027. The notes are dated 2027, so it is
+  meant for use in 2027.
+  After that day the scorer takes no more files.
+- The key stays hidden after closing, because a next edition would use the same
+  kinds of facts.
+- If a key proves wrong, we score all stored entries again and say so.
+
+HOW OFTEN
+- 3 scores per visitor per day, 300 per day for everybody.
+- The same file again gives the same score and uses nothing up.

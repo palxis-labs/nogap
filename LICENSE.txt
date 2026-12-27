@@ -1,0 +1,86 @@
+NoGap entry level, December 2026
+
+1. THE PROGRAM (nogap.py): MIT License
+
+Copyright (c) 2026 Vlad Zotta, NoGap (nogap.now)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. THE QUESTIONS, THE EXAMPLE ANSWERS AND THE TEXTS: CC BY-SA 4.0
+
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Please name "NoGap (nogap.now)" and say what you changed.
+
+3. CREDIT
+
+The rows in the questions come from pages of Wikipedia, by their many
+authors, CC BY-SA 4.0. We read their versions from September 2023 to the start
+of December 2026, chose rows and wrote our own short notes from them.
+English Wikipedia (en.wikipedia.org), unless marked otherwise:
+- European Union value added tax
+- G20
+- Left- and right-hand traffic
+- List of American Broadcasting Company television affiliates
+- List of Catholic bishops in the United States
+- List of European records in athletics
+- List of Major League Baseball managers
+- List of NHL head coaches
+- List of S&P 500 companies
+- List of SiriusXM channels
+- List of United States district and territorial courts
+- List of chancellors and vice-chancellors of British universities
+- List of circulating currencies
+- List of countries by central bank interest rates
+- List of current Indian chief justices
+- List of current Japanese governors
+- List of current NBA head coaches
+- List of current NFL head coaches
+- List of current NFL stadiums
+- List of current NHL captains and alternate captains
+- List of current Premier League and English Football League managers
+- List of current champions in WWE
+- List of current foreign ministers
+- List of current heads of state and government
+- List of current monarchs of sovereign states
+- List of current national association football team managers
+- List of current presidents of legislatures
+- List of custom Android distributions
+- List of heads of the diplomatic missions of the Holy See
+- List of judges of the European Court of Human Rights
+- List of mayors of the 50 largest cities in the United States
+- List of national anthems
+- List of national capitals
+- List of owners of English football clubs
+- List of principal conductors by orchestra
+- List of radio stations in New York
+- List of tallest buildings by U.S. state and territory
+- List of telephone country codes
+- List of time zones by country
+- Liste der deutschen Oberbürgermeister (German Wikipedia)
+- Major League Soccer
+- Marriage age in the United States
+- Minimum wage in the United States
+- Sales taxes in the United States
+- State adjutant general
+- UEFA
+- World Boxing Organization
+
+Names of teams, companies and competitions belong to their owners. NoGap is not
+connected with them or with Wikipedia.
