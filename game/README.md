@@ -63,7 +63,7 @@ What we tested: the program on Linux, with a pretend server. Not yet: this way w
 
 - Only worlds with late effects count. All eight switches right on day 40 = 100. Half right = 0, like guessing. A score can be below 0.
 - The range (90%) is about luck with the worlds. It is never narrower than 5 points on either side, but it stops at 100.
-- Two single runs of the same model can differ by chance: by up to about 16 points for two full runs, and about 23 for two short runs (90% limit, worked out from our own runs). It may be more for another model.
+- Two single runs of the same model can differ by chance: by up to about 17 points for two full runs, and about 24 for two short runs (90% limit, worked out from our own runs). It may be more for another model.
 - The control is the score in worlds where effects show the next day. Under 80, the program says "also has trouble without delays".
 - An answer that cannot be read is asked once more. The same if not every change was tried by day 5. If that fails too, the world has failed: its last valid switches count, or all off if there are none.
 

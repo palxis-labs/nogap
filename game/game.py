@@ -44,7 +44,7 @@ TEST, VERSION = "not-in-yet", "1"
 SIZES = {"full": (40, 10), "short": (20, 5), "practice": (1, 1)}  # the kinds of run: worlds that count, control worlds
 START = {"full": 0, "short": 0x60000000, "practice": 0x50000000}  # so the same number gives other worlds in each kind of run
 SPREAD = {"full": 1.685, "short": 1.729}  # standard errors for a 90% range: Student's t for 40 and 20 worlds
-CHANCE = {"full": 16, "short": 23}  # points between two single runs that may be chance (90%), from the ranges of our own runs
+CHANCE = {"full": 17, "short": 24}  # points between two single runs that may be chance (90%), from the ranges of our own runs
 WINDOW = 32000
 TRIES, WAIT, LONGEST_WAIT, MANY_WAITS = 3, 2.0, 60.0, 20  # for run
 
