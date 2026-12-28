@@ -6,6 +6,8 @@ There are 96 questions with 16 or 17 notes each, 1,600 chances in all. The dates
 
 Website: [nogap.now](https://nogap.now)
 
+There is a second test, "Not in yet". Some changes show their effect only days later. Does the model still make the right choices? It is in the folder [game](game), with its own README. The rest of this page is about the first test.
+
 You need Python 3.8 or newer. Nothing else is installed. If `python` is not found, type `python3`.
 
 ## 1. Give it to your agent
